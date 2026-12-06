@@ -2,8 +2,8 @@
 
 Aplikasi Android yang ringan dan mudah digunakan untuk membantu mahasiswa dalam membaca, menghafal, dan mengamalkan doa sehari-hari.
 
-![Build Status](https://shields.io)
-[![Version](https://shields.io)](https://github.com/ReizeJS/Doa-Harian/releases)
+[![Build Status](https://img.shields.io/travis/com/ReizeJS/Doa-Harian/main.svg?style=flat-square)](https://travis-ci.com/ReizeJS/Doa-Harian)
+[![Version](https://img.shields.io/github/v/release/ReizeJS/Doa-Harian?style=flat-square)](https://github.com/ReizeJS/Doa-Harian/releases)
 [![License](https://img.shields.io/github/license/ReizeJS/Doa-Harian?style=flat-square)](https://github.com/ReizeJS/Doa-Harian/blob/main/LICENSE)
 
 
