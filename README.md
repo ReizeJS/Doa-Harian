@@ -2,9 +2,10 @@
 
 Aplikasi Android yang ringan dan mudah digunakan untuk membantu mahasiswa dalam membaca, menghafal, dan mengamalkan doa sehari-hari.
 
-[![Build Status](https://img.shields.io/travis/com/ReizeJS/Doa-Harian/main.svg?style=flat-square)](https://travis-ci.com/ReizeJS/Doa-Harian)
-[![Version](https://img.shields.io/github/v/release/ReizeJS/Doa-Harian?style=flat-square)](https://github.com/ReizeJS/Doa-Harian/releases)
+![Build Status](https://shields.io)
+[![Version](https://shields.io)](https://github.com/ReizeJS/Doa-Harian/releases)
 [![License](https://img.shields.io/github/license/ReizeJS/Doa-Harian?style=flat-square)](https://github.com/ReizeJS/Doa-Harian/blob/main/LICENSE)
+
 
 ---
 
@@ -104,11 +105,12 @@ app/
 
 Kontribusi sangat diterima! Jika Anda ingin berkontribusi, silakan:
 
-1.  *Fork* repositori ini.
-2.  Buat *branch* fitur baru (`git checkout -b fitur-baru`).
-3.  *Commit* perubahan Anda (`git commit -m 'Menambahkan fitur X'`).
-4.  *Push* ke *branch* tersebut (`git push origin fitur-baru`).
-5.  Buat **Pull Request**.
+1. *Fork* repositori ini.
+2. Pindah ke *branch* `dev` dan pastikan sudah paling baru (`git checkout dev && git pull origin dev`).
+3. Buat *branch* fitur baru dari `dev` (`git checkout -b fitur-baru`).
+4. *Commit* perubahan Anda (`git commit -m 'Menambahkan fitur X'`).
+5. *Push* ke *branch* fitur Anda (`git push origin fitur-baru`).
+6. Buat **Pull Request** dengan target tujuan ke *branch* **`dev`**.
 
 Kami menghargai setiap masukan, baik itu perbaikan *bug*, penambahan fitur, maupun peningkatan dokumentasi.
 
@@ -131,7 +133,7 @@ Proyek ini dilisensikan di bawah lisensi [MIT License](LICENSE). Anda bebas meng
 **Dibuat dengan ❤️ oleh [ReizeJS](https://github.com/ReizeJS)**
 
 *   **Repositori:** [Doa-Harian](https://github.com/ReizeJS/Doa-Harian)
-*   **Kontak:** [lutfihamzah952@gmail.com]
+*   **Kontak:** lutfihamzah952@gmail.com
 
 Jangan lupa untuk memberi ★ **star** jika Anda menyukai proyek ini!
 
