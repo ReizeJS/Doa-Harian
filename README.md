@@ -1,94 +1,140 @@
-# 🤲 Aplikasi Doa Sehari-hari (Mobile)
+# 🤲 Aplikasi Doa Sehari-hari (Doa Harian)
 
-Aplikasi *mobile* ringan dan ramah pengguna yang menyediakan kumpulan doa sehari-hari lengkap dengan teks Arab, transliterasi Latin, dan terjemahan bahasa Indonesia. Dirancang untuk memudahkan pengguna membaca, menghafal, dan mengamalkan doa kapan saja, bahkan tanpa koneksi internet.
+Aplikasi Android yang ringan dan mudah digunakan untuk membantu mahasiswa dalam membaca, menghafal, dan mengamalkan doa sehari-hari.
 
-![Platform](https://shields.io)
-![License](https://shields.io)
-![Status](https://shields.io)
+[![Build Status](https://img.shields.io/travis/com/ReizeJS/Doa-Harian/main.svg?style=flat-square)](https://travis-ci.com/ReizeJS/Doa-Harian)
+[![Version](https://img.shields.io/github/v/release/ReizeJS/Doa-Harian?style=flat-square)](https://github.com/ReizeJS/Doa-Harian/releases)
+[![License](https://img.shields.io/github/license/ReizeJS/Doa-Harian?style=flat-square)](https://github.com/ReizeJS/Doa-Harian/blob/main/LICENSE)
+
+---
 
 ## ✨ Fitur Utama
 
-- **Kumpulan Doa Lengkap:** Berisi doa-doa pilihan mulai dari bangun tidur, sebelum/sesudah makan, keluar rumah, hingga doa perlindungan.
-- **Teks Arab, Latin & Arti:** Dilengkapi tulisan Arab yang jelas, bacaan Latin (transliterasi), dan terjemahan bahasa Indonesia.
-- **Mode Offline (Luring):** Semua data doa tersimpan secara lokal sehingga dapat diakses tanpa kuota internet.
-- **Pencarian Cepat:** Cari doa berdasarkan judul atau kata kunci tertentu secara instan.
-- **Fitur Favorit (Bookmark):** Simpan doa yang paling sering dibaca agar lebih mudah ditemukan kembali.
-- **Mode Gelap (Dark Mode):** Nyaman dibaca pada malam hari atau di tempat minim cahaya.
-- **Pengaturan Ukuran Font:** Sesuaikan ukuran teks Arab dan terjemahan sesuai kenyamanan mata.
+*   **Kumpulan Doa Lengkap:** Menyediakan berbagai doa harian, mulai dari aktivitas sehari-hari, perjalanan, hingga doa untuk kuliah dan ibadah.
+*   **Teks Arab, Latin & Terjemahan:** Setiap doa dilengkapi dengan teks Arab yang jelas, transliterasi Latin, dan terjemahan bahasa Indonesia.
+*   **Mode Offline:** Akses semua doa kapan saja dan di mana saja, bahkan tanpa koneksi internet.
+*   **Rekomendasi Kontekstual:** Menampilkan doa yang relevan berdasarkan waktu dan aktivitas harian pengguna.
+*   **Pencarian & Filter:** Kemampuan untuk mencari doa berdasarkan kata kunci dan memfilter berdasarkan kategori.
+*   **Fitur Favorit (Bookmark):** Simpan doa yang paling sering dibaca untuk akses cepat.
+*   **Mode Gelap (Dark Mode):** Pilihan tema gelap untuk kenyamanan mata di malam hari.
+*   **Pengaturan Ukuran Font:** Sesuaikan ukuran teks Arab sesuai preferensi pengguna.
+*   **Tips Menghafal Doa:** Menyediakan tips praktis untuk membantu pengguna menghafal doa dengan lebih efektif.
 
-## 📱 Tangkapan Layar (Screenshots)
+---
 
-| Halaman Utama | Detail Doa | Mode Gelap |
-| :---: | :---: | :---: |
-| ![Home](https://placeholder.com) | ![Detail](https://placeholder.com) | ![Dark Mode](https://placeholder.com) |
+## 🚀 Cara Menjalankan Proyek
 
-*(Ganti tautan gambar di atas dengan screenshot asli aplikasi Anda)*
+Proyek ini dikembangkan menggunakan Jetpack Compose dan Kotlin untuk Android.
 
-## 🛠️ Teknologi yang Digunakan
+### 1. Prasyarat
 
-- **Framework:** [Flutter / React Native / Kotlin / Swift] *(Sesuaikan dengan tech stack Anda)*
-- **Bahasa Pemrograman:** [Dart / JavaScript / TypeScript / Kotlin]
-- **Database Lokal:** [SQLite / Hive / AsyncStorage / Room]
-- **State Management:** [Provider / Bloc / Redux / Zustand]
+*   **Android Studio:** Versi terbaru direkomendasikan.
+*   **JDK:** Terinstal di sistem Anda.
+*   **Git:** Untuk mengkloning repositori.
 
-## 🚀 Cara Menjalankan Proyek (Local Setup)
+### 2. Instalasi & Setup
 
-Ikuti langkah-langkah berikut untuk menjalankan proyek ini di komputer lokal Anda:
+1.  **Kloning Repositori:**
+    ```bash
+    git clone https://github.com/ReizeJS/Doa-Harian.git
+    ```
+2.  **Buka Proyek di Android Studio:**
+    Buka Android Studio dan pilih `Open an existing project`, lalu arahkan ke direktori `Doa-Harian` yang baru saja dikloning.
+3.  **Sinkronisasi Gradle:**
+    Android Studio akan secara otomatis memulai sinkronisasi Gradle. Pastikan semua dependensi terunduh dengan benar.
+4.  **Jalankan Aplikasi:**
+    *   Hubungkan perangkat Android Anda atau gunakan Android Emulator.
+    *   Klik tombol `Run 'app'` di Android Studio untuk membangun dan menjalankan aplikasi.
 
-1. **Clone repositori ini**
-   ```bash
-   git clone https://github.com
-   ```
+---
 
-2. **Masuk ke direktori proyek**
-   ```bash
-   cd nama-repo-doa
-   ```
+## 💡 Teknologi yang Digunakan
 
-3. **Instal dependensi**
-   *(Pilih salah satu sesuai framework yang digunakan)*
-   ```bash
-   # Jika menggunakan Flutter
-   flutter pub get
+*   **Bahasa Pemrograman:** Kotlin
+*   **UI Toolkit:** Jetpack Compose
+*   **Arsitektur:** MVVM (Model-View-ViewModel)
+*   **State Management:** StateFlow, SharedFlow
+*   **Asynchronous Programming:** Coroutines
+*   **Data Persistence:** DataStore (untuk preferensi aplikasi)
+*   **Dependency Injection:** Hilt (implisit melalui ViewModel Factory)
+*   **Testing:** JUnit, Robolectric
 
-   # Jika menggunakan React Native (npm / yarn)
-   npm install
-   ```
-
-4. **Jalankan aplikasi**
-   ```bash
-   # Jika menggunakan Flutter
-   flutter run
-
-   # Jika menggunakan React Native
-   npx react-native run-android
-   ```
+---
 
 ## 📂 Struktur Folder
 
+Struktur proyek mengikuti konvensi pengembangan Android modern:
+
 ```text
-├── assets/             # Gambar, ikon, dan file font Arab
+app/
 ├── src/
-│   ├── components/     # Komponen UI yang dapat digunakan kembali
-│   ├── data/           # File JSON / database lokal kumpulan doa
-│   ├── screens/        # Halaman aplikasi (Home, Detail, Favorit, Pengaturan)
-│   └── utils/          # Fungsi bantuan (pencarian, tema, format teks)
-└── README.md
+│   ├── main/
+│   │   ├── java/com/example/
+│   │   │   ├── data/       # Repository, NetworkMonitor, TimeMonitor, PreferencesRepository
+│   │   │   ├── model/      # Data classes (Prayer, AppTimeZone, etc.) and Enums
+│   │   │   ├── ui/
+│   │   │   │   ├── components/ # Reusable UI components (BrandLogo, HeaderBar, etc.)
+│   │   │   │   ├── theme/      # App theme, colors, typography
+│   │   │   │   └── DoaHarianApp.kt # Main app entry point
+│   │   │   │   └── DoaHarianViewModel.kt # ViewModel for managing UI state
+│   │   │   │   └── MainScreen.kt # Main screen composable
+│   │   │   └── ...         # Other main package files
+│   │   ├── res/
+│   │   │   ├── drawable/     # App icons and background resources
+│   │   │   ├── font/         # Custom font files (PlusJakartaSans, Amiri)
+│   │   │   ├── mipmap-
+│   │   │   ├── values/       # Strings, themes, colors
+│   │   │   └── xml/          # Backup and data extraction rules
+│   │   └── AndroidManifest.xml
+│   ├── test/
+│   │   ├── java/com/example/
+│   │   │   ├── ...         # Unit and instrumentation tests
+│   └── ...
+├── build.gradle.kts
+├── gradle.properties
+├── gradle/ 
+├── LICENSE
+├── README.md
+└── settings.gradle.kts
 ```
+
+---
 
 ## 🤝 Kontribusi
 
-Kontribusi sangat terbuka! Jika Anda ingin menambahkan koleksi doa baru, memperbaiki *bug*, atau meningkatkan tampilan antarmuka:
+Kontribusi sangat diterima! Jika Anda ingin berkontribusi, silakan:
 
-1. *Fork* repositori ini.
-2. Buat *branch* fitur baru (`git checkout -b fitur-baru`).
-3. *Commit* perubahan Anda (`git commit -m 'Menambahkan fitur X'`).
-4. *Push* ke *branch* tersebut (`git push origin fitur-baru`).
-5. Buat **Pull Request**.
+1.  *Fork* repositori ini.
+2.  Buat *branch* fitur baru (`git checkout -b fitur-baru`).
+3.  *Commit* perubahan Anda (`git commit -m 'Menambahkan fitur X'`).
+4.  *Push* ke *branch* tersebut (`git push origin fitur-baru`).
+5.  Buat **Pull Request**.
+
+Kami menghargai setiap masukan, baik itu perbaikan *bug*, penambahan fitur, maupun peningkatan dokumentasi.
+
+---
 
 ## 📄 Lisensi
 
-Proyek ini dilisensikan di bawah [MIT License](LICENSE). Bebas digunakan dan dikembangkan untuk tujuan pembelajaran maupun manfaat umat.
+Proyek ini dilisensikan di bawah lisensi [MIT License](LICENSE). Anda bebas menggunakan, memodifikasi, dan mendistribusikan kode ini untuk tujuan pribadi maupun komersial.
 
 ---
-Dibuat dengan ❤️ oleh **[Nama Anda](https://github.com)**
+
+## 🌟 Penting
+
+*   **Aplikasi ini dirancang khusus untuk mahasiswa**, sehingga konten dan fitur disesuaikan dengan kebutuhan mereka.
+*   **Data doa tersimpan secara lokal**, memastikan privasi dan aksesibilitas offline.
+*   **Pengembangan aktif:** Kami terus berupaya untuk meningkatkan aplikasi ini dengan fitur-fitur baru dan perbaikan.
+
+---
+
+**Dibuat dengan ❤️ oleh [ReizeJS](https://github.com/ReizeJS)**
+
+*   **Repositori:** [Doa-Harian](https://github.com/ReizeJS/Doa-Harian)
+*   **Kontak:** [lutfihamzah952@gmail.com]
+
+Jangan lupa untuk memberi ★ **star** jika Anda menyukai proyek ini!
+
+
+---
+**<p align="center">Generated by [ReadmeCodeGen](https://www.readmecodegen.com/)</p>**
